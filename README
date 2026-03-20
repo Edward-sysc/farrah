@@ -1,0 +1,7 @@
+echo "# 218" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/fhaujovel-acuna/218.git
+git push -u origin main
